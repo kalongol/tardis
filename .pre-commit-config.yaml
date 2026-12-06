@@ -17,7 +17,8 @@ repos:
   - repo: https://github.com/Matterminers/dev-tools
     rev: "737e044dbeec13607e374a79bfb66af666ece6ff"
     hooks:
-      - id: contributors
+      # `contributors` retired in favour of all-contributors (.all-contributorsrc).
+      # The `changelog` hook lives in the same dev-tools repository and stays.
       - id: changelog
         args:
           - docs/source/changes

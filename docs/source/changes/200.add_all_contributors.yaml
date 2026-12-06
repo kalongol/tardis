@@ -6,9 +6,10 @@ description: |
   `.all-contributorsrc` and a rendered contributor table to the README, built
   from the GitHub contributors API so the logins and avatars are exact.
 
-  The `contributors` hook is deliberately left in place: retiring it and
-  installing the all-contributors bot are repository-level decisions, so this
-  change is additive and can be reverted on its own.
+  The `contributors` pre-commit hook is retired here and its generated
+  `CONTRIBUTORS` file removed, so there is a single source of truth for the
+  contributor list. The `changelog` hook lives in the same dev-tools repository
+  and is unaffected.
 issues:
 - 200
 pull requests: []
